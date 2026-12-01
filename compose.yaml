@@ -1,0 +1,20 @@
+# Runs the production build of the frontend in Nginx.
+#
+#   docker compose up -d --build         -> http://localhost:3000
+#
+# Nginx forwards /api/* to API_UPSTREAM. By default that's the Spring Boot API running on
+# your machine at port 8080 (started from the gymlog-spring-boot repo, either
+# `./mvnw spring-boot:run` or `docker compose --profile full up`).
+#
+# Want the WHOLE stack (DB + API + web) from one command? See "Full stack with Docker" in README.md.
+
+services:
+  web:
+    build: .
+    ports:
+      - '${WEB_PORT:-3000}:80'
+    environment:
+      API_UPSTREAM: ${API_UPSTREAM:-http://host.docker.internal:8080}
+    extra_hosts:
+      # Makes host.docker.internal work on Linux too (it's built in on Mac/Windows).
+      - 'host.docker.internal:host-gateway'

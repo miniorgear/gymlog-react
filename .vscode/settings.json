@@ -1,0 +1,23 @@
+{
+  // --- Formatting: Prettier on save ---
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+
+  // --- Linting: oxlint fixes on save where safe ---
+  "editor.codeActionsOnSave": {
+    "source.fixAll.oxc": "explicit"
+  },
+
+  // --- TypeScript: use the project's version, not VS Code's built-in one ---
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.preferences.importModuleSpecifier": "relative",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+
+  // --- Editor ---
+  "editor.rulers": [110],
+  "editor.linkedEditing": true,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "emmet.includeLanguages": { "typescriptreact": "html" },
+  "files.exclude": { "**/node_modules": true, "**/dist": true }
+}

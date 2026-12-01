@@ -1,0 +1,21 @@
+{
+  // Run & Debug panel (Ctrl+Shift+D). Start `npm run dev` first, then launch Chrome/Edge with
+  // the debugger attached. Breakpoints set in .tsx files in VS Code will pause the browser.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Debug in Chrome (needs npm run dev)",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "type": "msedge",
+      "request": "launch",
+      "name": "Debug in Edge (needs npm run dev)",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}"
+    }
+  ]
+}

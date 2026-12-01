@@ -1,0 +1,6 @@
+dist
+node_modules
+coverage
+package-lock.json
+# Docs are hand-formatted (aligned code comments in snippets)
+*.md

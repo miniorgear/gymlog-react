@@ -1,0 +1,20 @@
+{
+  // VS Code shows "Install recommended extensions?" when you open this folder.
+  // Or: Extensions panel -> filter "@recommended".
+  "recommendations": [
+    // Formats on save using .prettierrc.json
+    "esbenp.prettier-vscode",
+    // Shows oxlint warnings (rules of hooks, missing deps...) as you type
+    "oxc.oxc-vscode",
+    // Run / debug Vitest tests from the Testing panel
+    "vitest.explorer",
+    // Autocomplete for import paths
+    "christian-kohler.path-intellisense",
+    // Better error messages inline, next to the code
+    "usernamehw.errorlens",
+    // Dockerfile / compose support
+    "ms-azuretools.vscode-containers",
+    // Inline git blame/history
+    "eamodio.gitlens"
+  ]
+}
